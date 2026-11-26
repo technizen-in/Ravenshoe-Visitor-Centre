@@ -1,0 +1,1474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ravenshoe Visitor Centre | Explore Ravenshoe</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    color:#24332d;
+    background:#f5f4ee;
+    line-height:1.6;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+.container{
+    width:90%;
+    max-width:1180px;
+    margin:auto;
+}
+
+/* ================= HEADER ================= */
+
+header{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:#173f35;
+    color:white;
+    box-shadow:0 3px 15px rgba(0,0,0,.12);
+}
+
+.navbar{
+    min-height:76px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:25px;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo-icon{
+    width:46px;
+    height:46px;
+    background:#d7ad55;
+    color:#173f35;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:23px;
+}
+
+.logo h2{
+    font-size:19px;
+    line-height:1.1;
+}
+
+.logo span{
+    display:block;
+    font-size:10px;
+    color:#c8d8d2;
+    letter-spacing:1.5px;
+    margin-top:4px;
+}
+
+nav{
+    display:flex;
+    align-items:center;
+    gap:24px;
+}
+
+nav a{
+    font-size:14px;
+    font-weight:bold;
+    color:#e8efec;
+}
+
+nav a:hover{
+    color:#e4bb65;
+}
+
+.nav-btn{
+    background:#d7ad55;
+    color:#173f35;
+    padding:11px 18px;
+    border-radius:25px;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    min-height:650px;
+    display:flex;
+    align-items:center;
+    color:white;
+    background:
+        linear-gradient(90deg,rgba(14,48,39,.88),rgba(14,48,39,.42)),
+        url("https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1800&q=85");
+    background-size:cover;
+    background-position:center;
+}
+
+.hero-content{
+    max-width:720px;
+}
+
+.hero-tag{
+    display:inline-block;
+    border:1px solid #dfbd70;
+    color:#f0d38d;
+    padding:7px 15px;
+    border-radius:30px;
+    font-size:12px;
+    font-weight:bold;
+    letter-spacing:1.5px;
+    margin-bottom:20px;
+}
+
+.hero h1{
+    font-family:Georgia,serif;
+    font-size:clamp(45px,6vw,75px);
+    line-height:1.04;
+    margin-bottom:22px;
+}
+
+.hero h1 span{
+    color:#e6bd6b;
+}
+
+.hero p{
+    max-width:650px;
+    font-size:18px;
+    color:#edf2ef;
+    margin-bottom:32px;
+}
+
+.hero-buttons{
+    display:flex;
+    flex-wrap:wrap;
+    gap:13px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 23px;
+    border-radius:5px;
+    font-weight:bold;
+    transition:.2s;
+}
+
+.btn-primary{
+    background:#d7ad55;
+    color:#173f35;
+}
+
+.btn-primary:hover{
+    background:#e8c776;
+    transform:translateY(-2px);
+}
+
+.btn-outline{
+    border:1px solid white;
+    color:white;
+}
+
+.btn-outline:hover{
+    background:white;
+    color:#173f35;
+}
+
+/* ================= INFO BAR ================= */
+
+.info-bar{
+    background:#d7ad55;
+    color:#173f35;
+}
+
+.info-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+}
+
+.info{
+    text-align:center;
+    padding:20px;
+    border-right:1px solid rgba(23,63,53,.18);
+}
+
+.info:last-child{
+    border-right:0;
+}
+
+.info strong{
+    display:block;
+}
+
+.info small{
+    font-size:12px;
+}
+
+/* ================= COMMON ================= */
+
+section{
+    padding:90px 0;
+}
+
+.section-label{
+    color:#a47b2c;
+    font-size:12px;
+    letter-spacing:2px;
+    font-weight:bold;
+    text-transform:uppercase;
+    margin-bottom:10px;
+}
+
+.section-title{
+    font-family:Georgia,serif;
+    font-size:43px;
+    line-height:1.12;
+    margin-bottom:18px;
+}
+
+.section-text{
+    color:#66736d;
+    max-width:680px;
+}
+
+/* ================= ABOUT ================= */
+
+.about{
+    background:#fff;
+}
+
+.about-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:65px;
+    align-items:center;
+}
+
+.about-image{
+    min-height:450px;
+    border-radius:18px;
+    background:
+        linear-gradient(rgba(0,0,0,.08),rgba(0,0,0,.15)),
+        url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1100&q=85");
+    background-size:cover;
+    background-position:center;
+}
+
+.about-content p{
+    color:#66736d;
+    margin-bottom:17px;
+}
+
+.feature-list{
+    list-style:none;
+    margin-top:25px;
+}
+
+.feature-list li{
+    margin:11px 0;
+    font-weight:bold;
+}
+
+.feature-list li::before{
+    content:"✓";
+    color:#a47b2c;
+    margin-right:10px;
+}
+
+/* ================= DISCOVER ================= */
+
+.discover{
+    background:#edf1e9;
+}
+
+.discover-header{
+    text-align:center;
+    margin-bottom:45px;
+}
+
+.discover-header .section-text{
+    margin:auto;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.card{
+    background:white;
+    border-radius:14px;
+    overflow:hidden;
+    box-shadow:0 8px 25px rgba(20,50,40,.07);
+    transition:.25s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+}
+
+.card-image{
+    height:210px;
+    background-size:cover;
+    background-position:center;
+}
+
+.card:nth-child(1) .card-image{
+    background-image:url("https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=900&q=85");
+}
+
+.card:nth-child(2) .card-image{
+    background-image:url("https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=85");
+}
+
+.card:nth-child(3) .card-image{
+    background-image:url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=85");
+}
+
+.card-content{
+    padding:25px;
+}
+
+.card-content h3{
+    font-family:Georgia,serif;
+    font-size:21px;
+    margin-bottom:8px;
+}
+
+.card-content p{
+    color:#6c7771;
+    font-size:14px;
+}
+
+/* ================= VISITOR SERVICES ================= */
+
+.services{
+    background:#173f35;
+    color:white;
+}
+
+.services-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:center;
+}
+
+.services h2{
+    font-family:Georgia,serif;
+    font-size:43px;
+    line-height:1.1;
+    margin-bottom:18px;
+}
+
+.services p{
+    color:#c9d8d2;
+    margin-bottom:25px;
+}
+
+.service-boxes{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:14px;
+}
+
+.service-box{
+    background:#215347;
+    border:1px solid #376b5d;
+    padding:20px;
+    border-radius:10px;
+}
+
+.service-box strong{
+    display:block;
+    color:#e5c273;
+    margin-bottom:4px;
+}
+
+/* ================= CTA ================= */
+
+.cta{
+    background:#d7ad55;
+    color:#173f35;
+    text-align:center;
+}
+
+.cta h2{
+    font-family:Georgia,serif;
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.cta p{
+    max-width:650px;
+    margin:0 auto 25px;
+}
+
+.dark-btn{
+    display:inline-block;
+    background:#173f35;
+    color:white;
+    padding:14px 25px;
+    border-radius:5px;
+    font-weight:bold;
+}
+
+/* ================= TECHNIZEN ================= */
+
+.technizen{
+    background:#fffaf0;
+}
+
+.promo{
+    background:white;
+    border:2px solid #e4cf91;
+    border-radius:22px;
+    padding:55px;
+    position:relative;
+    overflow:hidden;
+    box-shadow:0 15px 45px rgba(110,85,25,.08);
+}
+
+.ribbon{
+    position:absolute;
+    right:0;
+    top:0;
+    background:#d7ad55;
+    color:#173f35;
+    padding:10px 23px;
+    border-radius:0 0 0 15px;
+    font-size:12px;
+    font-weight:bold;
+}
+
+.promo h2{
+    font-family:Georgia,serif;
+    font-size:44px;
+    line-height:1.1;
+    margin-bottom:12px;
+}
+
+.promo h2 span{
+    color:#a47b2c;
+}
+
+.promo-sub{
+    font-size:20px;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+.promo > p{
+    color:#66706b;
+    max-width:800px;
+}
+
+.price-box{
+    display:inline-block;
+    margin:28px 0;
+    background:#fff4d2;
+    border:1px solid #ead488;
+    padding:20px 30px;
+    border-radius:12px;
+}
+
+.price-box small{
+    display:block;
+    color:#6f612c;
+    font-weight:bold;
+}
+
+.price{
+    font-size:39px;
+    font-weight:900;
+}
+
+.renewal{
+    color:#198754;
+    font-size:14px;
+    font-weight:bold;
+}
+
+.benefits{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:13px;
+    margin:20px 0 30px;
+}
+
+.benefit{
+    padding:17px;
+    background:#fafafa;
+    border:1px solid #e8e8e8;
+    border-radius:9px;
+    font-size:13px;
+}
+
+.benefit strong{
+    display:block;
+    margin-bottom:5px;
+}
+
+/* ================= CONTACT ================= */
+
+.contact{
+    background:white;
+}
+
+.contact-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:45px;
+}
+
+.contact-card{
+    background:#f1f3ee;
+    padding:32px;
+    border-radius:15px;
+}
+
+.contact-row{
+    display:flex;
+    gap:14px;
+    margin:21px 0;
+}
+
+.contact-icon{
+    width:43px;
+    height:43px;
+    flex-shrink:0;
+    background:#fff0c2;
+    color:#8d6923;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:8px;
+}
+
+.contact-row strong{
+    display:block;
+}
+
+.contact-row span{
+    color:#66716b;
+    font-size:14px;
+}
+
+.map{
+    width:100%;
+    min-height:420px;
+    border:0;
+    border-radius:15px;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    background:#102b25;
+    color:white;
+    padding-top:55px;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:1.5fr 1fr 1fr;
+    gap:45px;
+    padding-bottom:45px;
+}
+
+.footer-brand p{
+    color:#aebdb7;
+    max-width:430px;
+    font-size:14px;
+    margin-top:12px;
+}
+
+footer h3{
+    margin-bottom:15px;
+}
+
+footer ul{
+    list-style:none;
+}
+
+footer li{
+    color:#aebdb7;
+    font-size:14px;
+    margin:9px 0;
+}
+
+.footer-bottom{
+    border-top:1px solid #2e4a43;
+    text-align:center;
+    padding:25px 15px;
+    color:#91a29b;
+    font-size:13px;
+}
+
+.footer-bottom a{
+    color:#e2bc68;
+    font-weight:bold;
+}
+
+/* ================= WHATSAPP ================= */
+
+.whatsapp{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    z-index:2000;
+    width:58px;
+    height:58px;
+    border-radius:50%;
+    background:#25D366;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:25px;
+    box-shadow:0 8px 25px rgba(0,0,0,.25);
+}
+
+/* ================= POPUP ================= */
+
+.popup-overlay{
+    position:fixed;
+    inset:0;
+    background:rgba(8,35,28,.8);
+    z-index:5000;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:20px;
+}
+
+.popup{
+    width:100%;
+    max-width:510px;
+    background:white;
+    border-radius:18px;
+    padding:40px;
+    text-align:center;
+}
+
+.popup-icon{
+    width:65px;
+    height:65px;
+    margin:0 auto 18px;
+    background:#d7ad55;
+    color:#173f35;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:28px;
+}
+
+.popup h2{
+    margin-bottom:12px;
+}
+
+.popup p{
+    color:#68736d;
+    font-size:14px;
+    margin-bottom:15px;
+}
+
+.popup a{
+    color:#987022;
+    font-weight:bold;
+}
+
+.popup-close{
+    width:100%;
+    padding:13px;
+    border:0;
+    border-radius:6px;
+    background:#173f35;
+    color:white;
+    cursor:pointer;
+    font-weight:bold;
+    margin-top:8px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:900px){
+
+    nav{
+        display:none;
+    }
+
+    .info-grid{
+        grid-template-columns:1fr;
+    }
+
+    .info{
+        border-right:0;
+        border-bottom:1px solid rgba(23,63,53,.15);
+    }
+
+    .about-grid,
+    .services-grid,
+    .contact-grid{
+        grid-template-columns:1fr;
+    }
+
+    .cards{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .benefits{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr;
+    }
+}
+
+@media(max-width:600px){
+
+    section{
+        padding:65px 0;
+    }
+
+    .hero{
+        min-height:580px;
+    }
+
+    .hero h1{
+        font-size:44px;
+    }
+
+    .section-title,
+    .services h2,
+    .promo h2,
+    .cta h2{
+        font-size:32px;
+    }
+
+    .cards{
+        grid-template-columns:1fr;
+    }
+
+    .service-boxes{
+        grid-template-columns:1fr;
+    }
+
+    .benefits{
+        grid-template-columns:1fr;
+    }
+
+    .promo{
+        padding:32px 22px;
+    }
+
+    .popup{
+        padding:30px 22px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ================= SAMPLE POPUP ================= -->
+
+<div class="popup-overlay" id="samplePopup">
+
+    <div class="popup">
+
+        <div class="popup-icon">🌿</div>
+
+        <h2>SAMPLE WEBSITE CONCEPT</h2>
+
+        <p>
+            This is a sample website concept created for
+            <strong>Ravenshoe Visitor Centre</strong>
+            by <strong>Technizen Solutions</strong>.
+        </p>
+
+        <p>
+            This website is a demonstration concept.
+            All rights reserved to Technizen Solutions only.
+        </p>
+
+        <p>
+            Want a website like this for your business?
+            <br>
+            <a href="https://technizen.com.au/promo" target="_blank">
+                technizen.com.au
+            </a>
+        </p>
+
+        <p>
+            WhatsApp:
+            <strong>+61 3 4236 1236</strong>
+        </p>
+
+        <button class="popup-close" onclick="closePopup()">
+            Continue to Website
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ================= HEADER ================= -->
+
+<header>
+
+    <div class="container navbar">
+
+        <div class="logo">
+
+            <div class="logo-icon">🌿</div>
+
+            <div>
+                <h2>Ravenshoe Visitor Centre</h2>
+                <span>DISCOVER • EXPLORE • EXPERIENCE</span>
+            </div>
+
+        </div>
+
+        <nav>
+
+            <a href="#about">About</a>
+            <a href="#discover">Discover</a>
+            <a href="#services">Visitor Info</a>
+            <a href="#contact">Contact</a>
+
+            <a class="nav-btn"
+               href="tel:+61740892243">
+                Call Us
+            </a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+    <div class="container">
+
+        <div class="hero-content">
+
+            <div class="hero-tag">
+                RAVENSHOE • QUEENSLAND
+            </div>
+
+            <h1>
+                Discover The<br>
+                <span>Highlands.</span>
+            </h1>
+
+            <p>
+                Your local starting point for discovering Ravenshoe,
+                its surrounding natural beauty, attractions and
+                experiences.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a class="btn btn-primary"
+                   href="#discover">
+                    Explore Ravenshoe
+                </a>
+
+                <a class="btn btn-outline"
+                   href="tel:+61740892243">
+                    📞 Call Visitor Centre
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= INFO BAR ================= -->
+
+<div class="info-bar">
+
+    <div class="container info-grid">
+
+        <div class="info">
+
+            <strong>📍 Visit Us</strong>
+
+            <small>
+                24 Moore St, Ravenshoe
+            </small>
+
+        </div>
+
+        <div class="info">
+
+            <strong>🌿 Explore</strong>
+
+            <small>
+                Attractions & local experiences
+            </small>
+
+        </div>
+
+        <div class="info">
+
+            <strong>📞 Information</strong>
+
+            <small>
+                +61 740 892 243
+            </small>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ================= ABOUT ================= -->
+
+<section class="about" id="about">
+
+    <div class="container about-grid">
+
+        <div class="about-image"></div>
+
+        <div class="about-content">
+
+            <div class="section-label">
+                Welcome
+            </div>
+
+            <h2 class="section-title">
+                Start your Ravenshoe adventure here.
+            </h2>
+
+            <p>
+                The Ravenshoe Visitor Centre is a local information
+                point for visitors exploring Ravenshoe and the
+                surrounding region.
+            </p>
+
+            <p>
+                Whether you're looking for places to visit, things
+                to see or information to help plan your trip, the
+                Visitor Centre can be a useful starting point.
+            </p>
+
+            <ul class="feature-list">
+
+                <li>Local visitor information</li>
+                <li>Travel and destination guidance</li>
+                <li>Things to see and explore</li>
+                <li>Information for visitors to Ravenshoe</li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= DISCOVER ================= -->
+
+<section class="discover" id="discover">
+
+    <div class="container">
+
+        <div class="discover-header">
+
+            <div class="section-label">
+                Discover
+            </div>
+
+            <h2 class="section-title">
+                Experience Ravenshoe
+            </h2>
+
+            <p class="section-text">
+                Explore the natural surroundings, local attractions
+                and experiences that make the Ravenshoe area worth
+                discovering.
+            </p>
+
+        </div>
+
+
+        <div class="cards">
+
+            <div class="card">
+
+                <div class="card-image"></div>
+
+                <div class="card-content">
+
+                    <h3>Natural Beauty</h3>
+
+                    <p>
+                        Discover beautiful landscapes and the
+                        natural environment around the region.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="card-image"></div>
+
+                <div class="card-content">
+
+                    <h3>Local Experiences</h3>
+
+                    <p>
+                        Find local attractions and experiences
+                        to include in your Ravenshoe visit.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="card-image"></div>
+
+                <div class="card-content">
+
+                    <h3>Explore Further</h3>
+
+                    <p>
+                        Use Ravenshoe as a starting point for
+                        discovering the wider region.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= VISITOR SERVICES ================= -->
+
+<section class="services" id="services">
+
+    <div class="container services-grid">
+
+        <div>
+
+            <div class="section-label">
+                Visitor Information
+            </div>
+
+            <h2>
+                Planning your trip?
+                Start with local information.
+            </h2>
+
+            <p>
+                Get useful information to help make your visit to
+                Ravenshoe easier, more enjoyable and better planned.
+            </p>
+
+            <a class="btn btn-primary"
+               href="tel:+61740892243">
+                Contact Visitor Centre
+            </a>
+
+        </div>
+
+
+        <div class="service-boxes">
+
+            <div class="service-box">
+
+                <strong>📍 Local Information</strong>
+
+                Find useful information about Ravenshoe and
+                surrounding areas.
+
+            </div>
+
+
+            <div class="service-box">
+
+                <strong>🗺️ Trip Planning</strong>
+
+                Get information to help plan your visit.
+
+            </div>
+
+
+            <div class="service-box">
+
+                <strong>🌿 Attractions</strong>
+
+                Discover places and experiences around the region.
+
+            </div>
+
+
+            <div class="service-box">
+
+                <strong>📸 Explore</strong>
+
+                Find inspiration for your next Ravenshoe visit.
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CTA ================= -->
+
+<section class="cta">
+
+    <div class="container">
+
+        <h2>Ready to Explore Ravenshoe?</h2>
+
+        <p>
+            Contact the Ravenshoe Visitor Centre for local
+            visitor information.
+        </p>
+
+        <a class="dark-btn"
+           href="tel:+61740892243">
+            📞 +61 740 892 243
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================= TECHNIZEN PROMO ================= -->
+
+<section class="technizen">
+
+    <div class="container">
+
+        <div class="promo">
+
+            <div class="ribbon">
+                WEBSITE OFFER
+            </div>
+
+            <div class="section-label">
+                Technizen Solutions
+            </div>
+
+            <h2>
+                <span>LOVE THIS WEBSITE?</span>
+            </h2>
+
+            <div class="promo-sub">
+                We Can Build A Similar Or Even Better Website For You.
+            </div>
+
+            <p>
+                Give your business or organisation a professional
+                online presence with your own custom website and
+                domain such as <strong>yourbusiness.com.au</strong>.
+            </p>
+
+
+            <div class="price-box">
+
+                <small>
+                    SINGLE PAGE WEBSITE
+                </small>
+
+                <div class="price">
+                    A$299
+                </div>
+
+                <small>
+                    Starting price for the first year
+                </small>
+
+                <div class="renewal">
+                    ✓ Renewal 60% OFF
+                </div>
+
+            </div>
+
+
+            <div class="benefits">
+
+                <div class="benefit">
+                    <strong>🌐 Own Domain</strong>
+                    yourbusiness.com.au
+                </div>
+
+                <div class="benefit">
+                    <strong>📱 Mobile Friendly</strong>
+                    Designed for phones and tablets.
+                </div>
+
+                <div class="benefit">
+                    <strong>🔎 Online Visibility</strong>
+                    Help people discover you online.
+                </div>
+
+                <div class="benefit">
+                    <strong>🛡 Brand Protection</strong>
+                    Build your own digital identity.
+                </div>
+
+                <div class="benefit">
+                    <strong>📞 More Enquiries</strong>
+                    Make it easy for people to contact you.
+                </div>
+
+                <div class="benefit">
+                    <strong>🕐 24×7 Availability</strong>
+                    Your information remains available online.
+                </div>
+
+                <div class="benefit">
+                    <strong>📈 Awareness</strong>
+                    Promote your services and activities.
+                </div>
+
+                <div class="benefit">
+                    <strong>⭐ Credibility</strong>
+                    Create a professional first impression.
+                </div>
+
+            </div>
+
+
+            <a class="btn btn-primary"
+               href="https://technizen.com.au/promo"
+               target="_blank">
+                Get Your Website
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CONTACT ================= -->
+
+<section class="contact" id="contact">
+
+    <div class="container">
+
+        <div class="section-label">
+            Contact
+        </div>
+
+        <h2 class="section-title">
+            Visit Ravenshoe Visitor Centre
+        </h2>
+
+
+        <div class="contact-grid">
+
+            <div class="contact-card">
+
+                <div class="contact-row">
+
+                    <div class="contact-icon">📍</div>
+
+                    <div>
+
+                        <strong>Address</strong>
+
+                        <span>
+                            24 Moore St,<br>
+                            Ravenshoe QLD 4888, Australia
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="contact-row">
+
+                    <div class="contact-icon">📞</div>
+
+                    <div>
+
+                        <strong>Phone</strong>
+
+                        <span>
+                            <a href="tel:+61740892243">
+                                +61 740 892 243
+                            </a>
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="contact-row">
+
+                    <div class="contact-icon">🌿</div>
+
+                    <div>
+
+                        <strong>Visitor Information</strong>
+
+                        <span>
+                            Contact us for local information
+                            and assistance with your visit.
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Google Maps -->
+
+            <iframe
+                class="map"
+                src="https://www.google.com/maps?q=Ravenshoe%20Visitor%20Centre,%2024%20Moore%20St,%20Ravenshoe%20QLD%204888,%20Australia&output=embed"
+                loading="lazy"
+                allowfullscreen>
+            </iframe>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="container footer-grid">
+
+        <div class="footer-brand">
+
+            <h2>Ravenshoe Visitor Centre</h2>
+
+            <p>
+                Your starting point for discovering Ravenshoe,
+                Queensland and the surrounding region.
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h3>Explore</h3>
+
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#discover">Discover</a></li>
+                <li><a href="#services">Visitor Information</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </div>
+
+
+        <div>
+
+            <h3>Contact</h3>
+
+            <ul>
+                <li>24 Moore St, Ravenshoe QLD 4888</li>
+                <li>+61 740 892 243</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        This sample website was developed by
+        <a href="https://technizen.in/">Technizen Solutions</a>.
+
+        <br><br>
+
+        Want a website like this for your business?
+        Contact Technizen Solutions.
+
+        <br><br>
+
+        © 2026 Technizen Solutions · Sample Website Concept
+
+    </div>
+
+</footer>
+
+
+<!-- ================= TECHNIZEN WHATSAPP ================= -->
+
+<a
+    class="whatsapp"
+    href="https://wa.me/61342361236"
+    target="_blank"
+    title="Contact Technizen Solutions">
+    💬
+</a>
+
+
+<script>
+
+function closePopup(){
+    document.getElementById("samplePopup").style.display="none";
+}
+
+</script>
+
+</body>
+</html>
